@@ -19,7 +19,6 @@ Aplikasi **Visual Block Programming** berbasis web yang terinspirasi dari **MATL
 
 ## Tampilan Aplikasi
 
-![BlockProgramming Workspace](docs/preview.png)
 
 <!-- Tip: Rekam layar saat Step-by-Step Run Animation berjalan, simpan sebagai docs/demo.gif, lalu aktifkan baris di bawah ini -->
 <!-- ![Step-by-Step Run Animation](docs/demo.gif) -->
