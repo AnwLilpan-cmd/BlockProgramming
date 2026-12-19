@@ -12,6 +12,8 @@ Aplikasi **Visual Block Programming** berbasis web yang terinspirasi dari **MATL
 ![NetworkX](https://img.shields.io/badge/NetworkX-3.3-f97316?style=flat-square)
 ![Pydantic](https://img.shields.io/badge/Pydantic-2.9.2-e92063?style=flat-square&logo=pydantic&logoColor=white)
 ![React Flow](https://img.shields.io/badge/Canvas-React_Flow-ff0072?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
 
 </div>
 
@@ -54,8 +56,9 @@ Aplikasi **Visual Block Programming** berbasis web yang terinspirasi dari **MATL
 
 ## Tech Stack
 
+* **Frontend:** TypeScript, React, React Flow (canvas visual & mini map), Node.js / npm
 * **Backend:** Python 3.10+, FastAPI `0.115.0`, Uvicorn `0.30.6`, NetworkX `3.3` (pemodelan & eksekusi graf alur blok), Pydantic `2.9.2`
-* **Frontend:** React, React Flow (canvas visual & mini map), Node.js / npm
+
 
 ## Struktur Proyek
 
