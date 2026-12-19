@@ -17,11 +17,6 @@ Aplikasi **Visual Block Programming** berbasis web yang terinspirasi dari **MATL
 
 ---
 
-## Tampilan Aplikasi
-
-
-<!-- Tip: Rekam layar saat Step-by-Step Run Animation berjalan, simpan sebagai docs/demo.gif, lalu aktifkan baris di bawah ini -->
-<!-- ![Step-by-Step Run Animation](docs/demo.gif) -->
 
 ## Tentang Proyek
 
@@ -89,7 +84,7 @@ Aplikasi **Visual Block Programming** berbasis web yang terinspirasi dari **MATL
 
 ```bash
 git clone [https://github.com/AnwLilpan-cmd/ew.git](https://github.com/AnwLilpan-cmd/ew.git)
-cd ew
+cd BlockProgramming
 ```
 
 ### 2. Jalankan Backend (FastAPI)
